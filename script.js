@@ -573,6 +573,7 @@ skillRender();
 // Database of Projects for Modal Rendering
 const projectsData = {
     1: {
+        img:"./Files/images/e-commerce.png",
         title: "E-Commerce Website",
         description: "A full-featured e-commerce platform allowing users to browse products, filter by category, manage cart contents, and proceed through checkout.",
         features: [
@@ -588,6 +589,7 @@ const projectsData = {
         demo: "https://itsaravindh.github.io/shopsphere/"
     },
     2: {
+    img:"./Files/images/emi.png",
     title: "EMI Calculator",
     description: "A responsive and user-friendly EMI Calculator application built with React to calculate monthly loan installments and understand loan repayment details.",
 
@@ -615,6 +617,7 @@ const projectsData = {
     demo: "https://itsaravindh.github.io/EMI-React"
 },
     3: {
+        img:"./Files/images/taskmanager.png",
         title: "Task Management App",
         description: "An intuitive task management tool designed to track everyday routines, priority items, and completion statuses.",
         features: [
