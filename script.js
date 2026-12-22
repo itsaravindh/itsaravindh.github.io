@@ -747,7 +747,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!data) return;
 
         modalBody.innerHTML = `
-            <img src="${data.image}" alt="${data.title}" class="w-full h-56 sm:h-64 object-cover rounded-xl mb-6" onerror="this.src='https://via.placeholder.com/600x400/1E293B/F8FAFC?text=${encodeURIComponent(data.title)}>
+            <img src="${data.image}" alt="${data.title}" class="w-full h-56 sm:h-64 object-cover rounded-xl mb-6" onerror="this.src='https://via.placeholder.com/600x400/1E293B/F8FAFC?text=${encodeURIComponent(data.title)}'">
             <h3 class="text-2xl font-bold mb-3">${data.title}</h3>
             <p class="text-lightSecondary dark:text-darkSecondary text-sm mb-6 leading-relaxed">${data.description}</p>
             
