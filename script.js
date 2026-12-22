@@ -581,41 +581,52 @@ const projectsData = {
             "Interactive cart state management",
             "Order summary calculation with taxation and discounts"
         ],
-        technologies: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "Node.js", "Express.js", "MongoDB"],
+        technologies: ["React Js", "CSS3", "Tailwind CSS"],
         challenges: "Ensuring state synchronization between client cart actions and real-time backend inventory numbers.",
         solutions: "Implemented RESTful validation middleware to check stock availability prior to final checkout submission.",
-        github: "https://github.com",
-        demo: "https://example.com"
+        github: "https://github.com/itsaravindh/shopsphere",
+        demo: "https://itsaravindh.github.io/shopsphere/"
     },
     2: {
-        title: "Journal Application",
-        description: "A privacy-focused daily journal application designed for recording personal updates, notes, and progress logs.",
-        features: [
-            "Full Create, Read, Update, Delete (CRUD) journal entries",
-            "Full-text search filter across past logs",
-            "Categorization using dynamic tags",
-            "User session storage using JWT"
-        ],
-        technologies: ["HTML5", "CSS3", "JavaScript ES6+", "Node.js", "Express.js", "MongoDB"],
-        challenges: "Managing fast search query execution across large collections of text data.",
-        solutions: "Created indexed fields on text properties inside MongoDB for faster search returns.",
-        github: "https://github.com",
-        demo: "https://example.com"
-    },
+    title: "EMI Calculator",
+    description: "A responsive and user-friendly EMI Calculator application built with React to calculate monthly loan installments and understand loan repayment details.",
+
+    features: [
+        "Calculate monthly EMI based on loan amount, interest rate, and tenure",
+        "Real-time EMI calculation when input values change",
+        "Display total interest payable and total repayment amount",
+        "Interactive loan input fields with validation",
+        "Visual breakdown of principal and interest using charts",
+        "Responsive design for desktop, tablet, and mobile devices"
+    ],
+
+    technologies: [
+        "HTML5",
+        "CSS3",
+        "JavaScript ES6+",
+        "React.js",
+    ],
+
+    challenges: "Implementing accurate EMI calculations and dynamically updating loan repayment details whenever users modify input values.",
+
+    solutions: "Implemented the standard EMI formula using React state management to calculate monthly installments, total interest, and total repayment dynamically with input validation.",
+
+    github: "https://github.com/itsaravindh/EMI-React",
+    demo: "https://itsaravindh.github.io/EMI-React"
+},
     3: {
         title: "Task Management App",
         description: "An intuitive task management tool designed to track everyday routines, priority items, and completion statuses.",
         features: [
             "Interactive task Creation and Editing",
-            "Drag and drop state updating",
             "Status filtering (Pending, In Progress, Completed)",
             "Local storage state backup"
         ],
-        technologies: ["HTML5", "CSS3", "JavaScript ES6+", "Tailwind CSS"],
+        technologies: ["HTML5", "CSS3", "JavaScript ES6+"],
         challenges: "Persisting task updates cleanly without a full backend service.",
         solutions: "Utilized browser LocalStorage serialization with unique key generation algorithms.",
-        github: "https://github.com",
-        demo: "https://example.com"
+        github: "https://github.com/itsaravindh/todo-manager",
+        demo: "https://itsaravindh.github.io/todo-manager"
     }
 };
 
